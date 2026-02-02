@@ -1,0 +1,18 @@
+{
+  "files": {
+    "main.js": "/valentine-app/static/js/main.02816cc2.js",
+    "static/media/valentine.mp3": "/valentine-app/static/media/valentine.7ba38760ac0c45dd2d83.mp3",
+    "static/media/valentine2.jpeg": "/valentine-app/static/media/valentine2.b234bd62453a11a9d13c.jpeg",
+    "static/media/valentine4.jpeg": "/valentine-app/static/media/valentine4.f7b1e835fb109c05f22d.jpeg",
+    "static/media/valentine6.jpeg": "/valentine-app/static/media/valentine6.e2d9dfba78bf5db8f91d.jpeg",
+    "static/media/valentine5.jpeg": "/valentine-app/static/media/valentine5.7658948d434b3692a701.jpeg",
+    "static/media/valentine3.jpeg": "/valentine-app/static/media/valentine3.cbc546ce4d4e5a297830.jpeg",
+    "static/media/valentine7.jpeg": "/valentine-app/static/media/valentine7.3ab68253397e76ef370d.jpeg",
+    "static/media/valentine1.jpeg": "/valentine-app/static/media/valentine1.21cd60c0a7682a927938.jpeg",
+    "index.html": "/valentine-app/index.html",
+    "main.02816cc2.js.map": "/valentine-app/static/js/main.02816cc2.js.map"
+  },
+  "entrypoints": [
+    "static/js/main.02816cc2.js"
+  ]
+}
